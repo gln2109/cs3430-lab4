@@ -8,7 +8,7 @@
 
 <body style="font-family: arial">
     <h2 id="header" style="transition: color 0.2s">COMS3430 - Lab 4</h2>
-
+    <h3>Cellular Automata Automated Composition</h3>
     <div style="display: flex; flex-direction: column; gap: 20px">
         <div>
             <button onclick="startCA()">Start</button>
@@ -19,11 +19,19 @@
             <input type="range" min="1" max="10" value="5" id="rateInput">
             <span id="rateValue">5 s</span>
         </div>
-            <div id="visDiv"></div>
-
-
-
+        <div id="visDiv"></div>
     </div>
+    <p>
+        In this lab, I have implemented a 2D Cellular Automata simulation that plays notes.
+        The simulation grid has 10 rows and 24 columns and is initially populated randomly with active cells.
+        On each step, each cell moves one grid space diagonally.
+        Cells can overlap during this update, resulting in the removal of one.
+        This results in a simulation whose active cell count will trend downwards over time.
+        <br>
+        To play notes on each step, cell columns represent frequency and rows determine the order in which the notes play.
+        In other words, notes play from the top to the bottom of the grid, one note per tenth of a step.
+
+    </p>
 
 
 
