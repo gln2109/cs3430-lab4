@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Lab3-COMS3430</title>
+</head>
+
+<body style="font-family: arial">
+    <h2 id="header" style="transition: color 0.2s">COMS3430 - Lab 4</h2>
+
+    <div style="display: flex; flex-direction: column; gap: 20px">
+        <div>
+            <button onclick="startCA()">Start</button>
+            <button onclick="resetCA()">Reset</button>
+        </div>
+        <div>
+            <label for="rateInput">Step Time</label>
+            <input type="range" min="1" max="10" value="5" id="rateInput">
+            <span id="rateValue">5 s</span>
+        </div>
+            <div id="visDiv"></div>
+
+
+
+    </div>
+
+
+
+</body>
+
+<script src="main.js"></script>
+
+</html>
