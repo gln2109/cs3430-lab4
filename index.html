@@ -15,22 +15,29 @@
             <button onclick="resetCA()">Reset</button>
         </div>
         <div>
-            <label for="rateInput">Step Time</label>
+            <label for="rateInput">Step Duration: </label>
             <input type="range" min="1" max="10" value="5" id="rateInput">
             <span id="rateValue">5 s</span>
         </div>
         <div id="visDiv"></div>
     </div>
     <p>
-        In this lab, I have implemented a 2D Cellular Automata simulation that plays notes.
-        The simulation grid has 10 rows and 24 columns and is initially populated randomly with active cells.
-        On each step, each cell moves one grid space diagonally.
+        In this lab, I implemented a 2D Cellular Automata simulation that performs automated composition.
+        The simulation grid consists of 10 rows and 24 columns that are initially populated randomly with active cells.
+    </p>
+    <p>
+        On each step, each cell moves one grid space in a random diagonal direction.
         Cells can overlap during this update, resulting in the removal of one.
-        This results in a simulation whose active cell count will trend downwards over time.
-        <br>
+        This provides a simulation whose active cell count will trend downwards over time.
+    </p>
+    <p>
         To play notes on each step, cell columns represent frequency and rows determine the order in which the notes play.
-        In other words, notes play from the top to the bottom of the grid, one note per tenth of a step.
-
+        Notes play from the top to the bottom of the grid, one note per tenth of a step.
+        Multiple frequencies can play at the same time, resulting in additive synthesis.
+    </p>
+    <p>
+        Step duration can be changed and will update upon starting a new simulation.
+        Note that it may take a few seconds for notes to stop playing after reset.
     </p>
 
 
